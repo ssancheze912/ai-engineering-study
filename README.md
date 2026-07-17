@@ -6,6 +6,7 @@ Structured, hands-on path from developer → applied AI Engineer. Lessons in Eng
 ## Layout
 
 - **`HANDOFF.md`** — the roadmap (7 phases), progress tracker, and study conventions. Start here.
+- **`GLOSSARY.md`** — running EN↔ES glossary of ML terms + English confusables.
 - **`classes/`** — one folder per phase/section; each topic is a `.md` lesson + a runnable `.py`.
   Lesson format: analogy → technique → code → when to use it → reflection questions.
 - **`Taller Parcial 2 2026-1.pdf`** — the university workshop that seeds Phase 0 (classic ML).
