@@ -1,0 +1,12 @@
+# Virtual environment (machine-specific, recreate with: py -V:3.12 -m venv .venv)
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
